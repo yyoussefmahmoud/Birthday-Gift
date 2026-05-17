@@ -1,0 +1,93 @@
+body {
+    background: linear-gradient(#A2D2FF, #EFB0C9);
+    color: #FFFFFF;
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+}
+
+#image {
+    width: 150px;
+    border: 6px solid #EFB0C9;
+    border-radius: 50%;
+}
+
+h1, h2, h3, h4, p { /* called a group css selector */
+    text-shadow: 0px 0px 1px black;
+}
+
+#bday-age {
+    background: #EFB0C9;
+    padding : 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0px 10px 0px;
+}
+
+#bday-date {
+    margin: 0px;
+    background: #EFB0C9;
+    padding : 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0px;
+}
+
+.gift-img {
+    margin: 0 auto;
+    width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 8px;
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover; /* to adjust the too big image problem*/
+}
+
+#gift-img-happy:hover {
+    background-image: url("images/happy.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("images/hot.gif");
+}
+
+#gift-img-genius:hover {
+    background-image: url("images/genius.gif");
+}
+
+#gift-img-badass:hover {
+    background-image: url("images/badass.gif");
+}
+
+#gift-img-cheers { /* it overrides the .gift-img because it is more specific (id selector is more specific than class selector)*/
+    height: 200px;
+}
+
+#gift-img-cheers:hover {
+    background-image: url("images/cheers.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px; /* left and right are auto for centering */
+}
+
+a {
+    color: white;
+}
